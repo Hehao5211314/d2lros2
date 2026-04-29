@@ -1,0 +1,78 @@
+[0.006s] Invoking command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber -- -j16 -l16
+[0.058s] [ 16%] [32mBuilding CXX object CMakeFiles/subscriber_member_function_with_unique_network_flow_endpoints.dir/member_function_with_unique_network_flow_endpoints.cpp.o[0m
+[0.058s] [ 16%] [32mBuilding CXX object CMakeFiles/subscriber_member_function_with_topic_statistics.dir/member_function_with_topic_statistics.cpp.o[0m
+[0.059s] [ 16%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber.dir/rclcpp_components/node_main_wait_set_subscriber.cpp.o[0m
+[0.059s] [ 16%] [32mBuilding CXX object CMakeFiles/subscriber_member_function.dir/member_function.cpp.o[0m
+[0.059s] [ 20%] [32mBuilding CXX object CMakeFiles/subscriber_lambda.dir/lambda.cpp.o[0m
+[0.059s] [ 25%] [32mBuilding CXX object CMakeFiles/subscriber_content_filtering.dir/content_filtering.cpp.o[0m
+[0.059s] [ 29%] [32mBuilding CXX object CMakeFiles/time_triggered_wait_set_subscriber.dir/rclcpp_components/node_main_time_triggered_wait_set_subscriber.cpp.o[0m
+[0.059s] [ 33%] [32mBuilding CXX object CMakeFiles/subscriber_not_composable.dir/not_composable.cpp.o[0m
+[0.059s] [ 37%] [32mBuilding CXX object CMakeFiles/subscriber_member_function_with_type_adapter.dir/member_function_with_type_adapter.cpp.o[0m
+[0.059s] [ 41%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber_library.dir/time_triggered_wait_set_subscriber.cpp.o[0m
+[0.059s] [ 45%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber_library.dir/wait_set_subscriber.cpp.o[0m
+[0.060s] [ 50%] [32mBuilding CXX object CMakeFiles/static_wait_set_subscriber.dir/rclcpp_components/node_main_static_wait_set_subscriber.cpp.o[0m
+[0.060s] [ 54%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber_library.dir/static_wait_set_subscriber.cpp.o[0m
+[3.735s] [ 58%] [32m[1mLinking CXX executable wait_set_subscriber[0m
+[3.981s] [ 58%] Built target wait_set_subscriber
+[4.310s] [ 62%] [32m[1mLinking CXX executable static_wait_set_subscriber[0m
+[4.351s] [ 66%] [32m[1mLinking CXX executable time_triggered_wait_set_subscriber[0m
+[4.462s] [ 66%] Built target static_wait_set_subscriber
+[4.561s] [ 66%] Built target time_triggered_wait_set_subscriber
+[9.045s] [ 70%] [32m[1mLinking CXX executable subscriber_not_composable[0m
+[9.078s] [ 75%] [32m[1mLinking CXX executable subscriber_lambda[0m
+[9.104s] [ 79%] [32m[1mLinking CXX executable subscriber_member_function[0m
+[9.125s] [ 83%] [32m[1mLinking CXX executable subscriber_content_filtering[0m
+[9.463s] [ 83%] Built target subscriber_not_composable
+[9.587s] [ 83%] Built target subscriber_content_filtering
+[9.650s] [ 83%] Built target subscriber_lambda
+[9.685s] [ 83%] Built target subscriber_member_function
+[9.850s] [ 87%] [32m[1mLinking CXX executable subscriber_member_function_with_topic_statistics[0m
+[10.111s] [ 91%] [32m[1mLinking CXX executable subscriber_member_function_with_unique_network_flow_endpoints[0m
+[10.209s] [ 91%] Built target subscriber_member_function_with_topic_statistics
+[10.395s] [ 91%] Built target subscriber_member_function_with_unique_network_flow_endpoints
+[10.692s] [ 95%] [32m[1mLinking CXX executable subscriber_member_function_with_type_adapter[0m
+[10.840s] [100%] [32m[1mLinking CXX shared library libwait_set_subscriber_library.so[0m
+[11.050s] [100%] Built target subscriber_member_function_with_type_adapter
+[11.453s] [100%] Built target wait_set_subscriber_library
+[11.468s] Invoked command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber -- -j16 -l16
+[11.470s] Invoking command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber
+[11.477s] -- Install configuration: ""
+[11.477s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/wait_set_subscriber
+[11.477s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/wait_set_subscriber" to ""
+[11.477s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/static_wait_set_subscriber
+[11.478s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/static_wait_set_subscriber" to ""
+[11.478s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/time_triggered_wait_set_subscriber
+[11.478s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/time_triggered_wait_set_subscriber" to ""
+[11.478s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/libwait_set_subscriber_library.so
+[11.486s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/libwait_set_subscriber_library.so" to ""
+[11.486s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_lambda
+[11.489s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_lambda" to ""
+[11.489s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function
+[11.492s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function" to ""
+[11.493s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_topic_statistics
+[11.496s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_topic_statistics" to ""
+[11.496s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_type_adapter
+[11.500s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_type_adapter" to ""
+[11.500s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_unique_network_flow_endpoints
+[11.503s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_unique_network_flow_endpoints" to ""
+[11.503s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_not_composable
+[11.507s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_not_composable" to ""
+[11.507s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_content_filtering
+[11.510s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_content_filtering" to ""
+[11.510s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_minimal_subscriber
+[11.510s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_minimal_subscriber
+[11.511s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/ament_prefix_path.sh
+[11.511s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/ament_prefix_path.dsv
+[11.511s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/path.sh
+[11.511s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/path.dsv
+[11.511s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.bash
+[11.512s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.sh
+[11.512s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.zsh
+[11.512s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.dsv
+[11.512s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/package.dsv
+[11.513s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/packages/examples_rclcpp_minimal_subscriber
+[11.513s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/rclcpp_components/examples_rclcpp_minimal_subscriber
+[11.513s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/cmake/examples_rclcpp_minimal_subscriberConfig.cmake
+[11.513s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/cmake/examples_rclcpp_minimal_subscriberConfig-version.cmake
+[11.514s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/package.xml
+[11.515s] Invoked command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber

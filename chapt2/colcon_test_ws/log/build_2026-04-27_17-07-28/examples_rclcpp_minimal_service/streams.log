@@ -1,0 +1,2 @@
+[0.059s] Invoking command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_service': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_service -- -j16 -l16
+[4.572s] [ 50%] [32mBuilding CXX object CMakeFiles/service_main.dir/main.cpp.o[0m

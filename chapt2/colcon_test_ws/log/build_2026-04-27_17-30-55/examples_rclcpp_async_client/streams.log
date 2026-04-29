@@ -1,0 +1,25 @@
+[0.010s] Invoking command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client -- -j16 -l16
+[0.071s] [ 50%] [32mBuilding CXX object CMakeFiles/client_main.dir/main.cpp.o[0m
+[3.086s] [100%] [32m[1mLinking CXX executable client_main[0m
+[3.237s] [100%] Built target client_main
+[3.247s] Invoked command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client -- -j16 -l16
+[3.256s] Invoking command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client
+[3.261s] -- Install configuration: ""
+[3.261s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/lib/examples_rclcpp_async_client/client_main
+[3.262s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/lib/examples_rclcpp_async_client/client_main" to ""
+[3.263s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_async_client
+[3.263s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_async_client
+[3.263s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/environment/ament_prefix_path.sh
+[3.263s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/environment/ament_prefix_path.dsv
+[3.264s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/environment/path.sh
+[3.264s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/environment/path.dsv
+[3.264s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/local_setup.bash
+[3.264s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/local_setup.sh
+[3.265s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/local_setup.zsh
+[3.265s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/local_setup.dsv
+[3.265s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/package.dsv
+[3.265s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/ament_index/resource_index/packages/examples_rclcpp_async_client
+[3.266s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/cmake/examples_rclcpp_async_clientConfig.cmake
+[3.266s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/cmake/examples_rclcpp_async_clientConfig-version.cmake
+[3.266s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/package.xml
+[3.267s] Invoked command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client

@@ -1,0 +1,40 @@
+[0.006s] Invoking command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_client': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_client -- -j16 -l16
+[0.051s] [ 50%] [32mBuilding CXX object CMakeFiles/action_client_not_composable.dir/not_composable.cpp.o[0m
+[0.051s] [ 50%] [32mBuilding CXX object CMakeFiles/action_client_not_composable_with_cancel.dir/not_composable_with_cancel.cpp.o[0m
+[0.051s] [ 50%] [32mBuilding CXX object CMakeFiles/action_client_not_composable_with_feedback.dir/not_composable_with_feedback.cpp.o[0m
+[0.051s] [ 50%] [32mBuilding CXX object CMakeFiles/action_client_member_functions.dir/member_functions.cpp.o[0m
+[3.291s] [ 62%] [32m[1mLinking CXX executable action_client_not_composable[0m
+[3.341s] [ 75%] [32m[1mLinking CXX executable action_client_not_composable_with_feedback[0m
+[3.435s] [ 75%] Built target action_client_not_composable
+[3.483s] [ 75%] Built target action_client_not_composable_with_feedback
+[3.484s] [ 87%] [32m[1mLinking CXX executable action_client_member_functions[0m
+[3.496s] [100%] [32m[1mLinking CXX executable action_client_not_composable_with_cancel[0m
+[3.630s] [100%] Built target action_client_member_functions
+[3.635s] [100%] Built target action_client_not_composable_with_cancel
+[3.646s] Invoked command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_client' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_client -- -j16 -l16
+[3.648s] Invoking command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_client': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_client
+[3.654s] -- Install configuration: ""
+[3.654s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/lib/examples_rclcpp_minimal_action_client/action_client_member_functions
+[3.656s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/lib/examples_rclcpp_minimal_action_client/action_client_member_functions" to ""
+[3.656s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/lib/examples_rclcpp_minimal_action_client/action_client_not_composable
+[3.657s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/lib/examples_rclcpp_minimal_action_client/action_client_not_composable" to ""
+[3.657s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/lib/examples_rclcpp_minimal_action_client/action_client_not_composable_with_cancel
+[3.658s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/lib/examples_rclcpp_minimal_action_client/action_client_not_composable_with_cancel" to ""
+[3.658s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/lib/examples_rclcpp_minimal_action_client/action_client_not_composable_with_feedback
+[3.659s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/lib/examples_rclcpp_minimal_action_client/action_client_not_composable_with_feedback" to ""
+[3.659s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_minimal_action_client
+[3.660s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_minimal_action_client
+[3.660s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/environment/ament_prefix_path.sh
+[3.660s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/environment/ament_prefix_path.dsv
+[3.661s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/environment/path.sh
+[3.661s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/environment/path.dsv
+[3.661s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/local_setup.bash
+[3.661s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/local_setup.sh
+[3.662s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/local_setup.zsh
+[3.662s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/local_setup.dsv
+[3.662s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/package.dsv
+[3.662s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/ament_index/resource_index/packages/examples_rclcpp_minimal_action_client
+[3.663s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/cmake/examples_rclcpp_minimal_action_clientConfig.cmake
+[3.663s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/cmake/examples_rclcpp_minimal_action_clientConfig-version.cmake
+[3.663s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client/share/examples_rclcpp_minimal_action_client/package.xml
+[3.665s] Invoked command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_client' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_client

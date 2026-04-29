@@ -1,0 +1,81 @@
+[0.006s] Invoking command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set -- -j16 -l16
+[0.053s] [  8%] [32mBuilding CXX object CMakeFiles/wait_set_topics_and_timer.dir/src/wait_set_topics_and_timer.cpp.o[0m
+[0.053s] [  8%] [32mBuilding CXX object CMakeFiles/talker.dir/src/talker.cpp.o[0m
+[0.053s] [ 12%] [32mBuilding CXX object CMakeFiles/listener.dir/src/listener.cpp.o[0m
+[0.053s] [ 20%] [32mBuilding CXX object CMakeFiles/wait_set_talker.dir/rclcpp_components/node_main_wait_set_talker.cpp.o[0m
+[0.054s] [ 20%] [32mBuilding CXX object CMakeFiles/wait_set.dir/src/wait_set.cpp.o[0m
+[0.054s] [ 29%] [32mBuilding CXX object CMakeFiles/thread_safe_wait_set.dir/src/thread_safe_wait_set.cpp.o[0m
+[0.054s] [ 29%] [32mBuilding CXX object CMakeFiles/static_wait_set.dir/src/static_wait_set.cpp.o[0m
+[0.054s] [ 37%] [32mBuilding CXX object CMakeFiles/wait_set_random_order.dir/src/wait_set_random_order.cpp.o[0m
+[0.054s] [ 37%] [32mBuilding CXX object CMakeFiles/executor_random_order.dir/src/executor_random_order.cpp.o[0m
+[0.055s] [ 41%] [32mBuilding CXX object CMakeFiles/wait_set_listener.dir/rclcpp_components/node_main_wait_set_listener.cpp.o[0m
+[0.056s] [ 45%] [32mBuilding CXX object CMakeFiles/wait_set_topics_with_different_rates.dir/src/wait_set_topics_with_different_rates.cpp.o[0m
+[3.749s] [ 50%] [32m[1mLinking CXX executable wait_set_talker[0m
+[3.955s] [ 50%] Built target wait_set_talker
+[4.092s] [ 54%] [32m[1mLinking CXX executable wait_set_listener[0m
+[4.302s] [ 54%] Built target wait_set_listener
+[4.943s] [ 58%] [32m[1mLinking CXX shared library libtalker.so[0m
+[5.211s] [ 58%] Built target talker
+[8.482s] [ 62%] [32m[1mLinking CXX executable static_wait_set[0m
+[8.846s] [ 62%] Built target static_wait_set
+[8.854s] [ 66%] [32m[1mLinking CXX executable thread_safe_wait_set[0m
+[8.976s] [ 70%] [32m[1mLinking CXX shared library liblistener.so[0m
+[9.323s] [ 70%] Built target thread_safe_wait_set
+[9.379s] [ 75%] [32m[1mLinking CXX executable executor_random_order[0m
+[9.454s] [ 75%] Built target listener
+[9.484s] [ 79%] [32mBuilding CXX object CMakeFiles/wait_set_composed.dir/src/wait_set_composed.cpp.o[0m
+[9.515s] [ 83%] [32m[1mLinking CXX executable wait_set[0m
+[9.793s] [ 87%] [32m[1mLinking CXX executable wait_set_topics_and_timer[0m
+[9.847s] [ 87%] Built target executor_random_order
+[9.861s] [ 91%] [32m[1mLinking CXX executable wait_set_topics_with_different_rates[0m
+[10.017s] [ 91%] Built target wait_set
+[10.042s] [ 95%] [32m[1mLinking CXX executable wait_set_random_order[0m
+[10.199s] [ 95%] Built target wait_set_topics_and_timer
+[10.255s] [ 95%] Built target wait_set_topics_with_different_rates
+[10.392s] [ 95%] Built target wait_set_random_order
+[12.045s] [100%] [32m[1mLinking CXX executable wait_set_composed[0m
+[12.192s] [100%] Built target wait_set_composed
+[12.207s] Invoked command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set -- -j16 -l16
+[12.209s] Invoking command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set
+[12.215s] -- Install configuration: ""
+[12.215s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_talker
+[12.216s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_talker" to ""
+[12.216s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_listener
+[12.216s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_listener" to ""
+[12.216s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/libtalker.so
+[12.218s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/libtalker.so" to ""
+[12.218s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/liblistener.so
+[12.226s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/liblistener.so" to ""
+[12.226s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set
+[12.231s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set" to ""
+[12.231s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/static_wait_set
+[12.235s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/static_wait_set" to ""
+[12.235s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/thread_safe_wait_set
+[12.240s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/thread_safe_wait_set" to ""
+[12.240s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_topics_and_timer
+[12.244s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_topics_and_timer" to ""
+[12.244s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_random_order
+[12.249s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_random_order" to ""
+[12.249s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/executor_random_order
+[12.253s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/executor_random_order" to ""
+[12.253s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_topics_with_different_rates
+[12.257s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_topics_with_different_rates" to ""
+[12.258s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_composed
+[12.258s] -- Set runtime path of "/home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_composed" to ""
+[12.258s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_wait_set
+[12.258s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_wait_set
+[12.259s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/ament_prefix_path.sh
+[12.259s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/ament_prefix_path.dsv
+[12.259s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/path.sh
+[12.259s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/path.dsv
+[12.260s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.bash
+[12.260s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.sh
+[12.260s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.zsh
+[12.260s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.dsv
+[12.261s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/package.dsv
+[12.261s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/packages/examples_rclcpp_wait_set
+[12.261s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/rclcpp_components/examples_rclcpp_wait_set
+[12.261s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/cmake/examples_rclcpp_wait_setConfig.cmake
+[12.261s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/cmake/examples_rclcpp_wait_setConfig-version.cmake
+[12.262s] -- Installing: /home/hh/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/package.xml
+[12.264s] Invoked command in '/home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hh/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set

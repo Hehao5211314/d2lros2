@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+chapt2/chapt2_ws/build/
+chapt2/chapt2_ws/install/
+chapt2/chapt2_ws/log/
